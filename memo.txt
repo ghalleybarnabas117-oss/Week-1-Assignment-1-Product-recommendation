@@ -1,0 +1,19 @@
+# Here is the demo how that product_catelog.py program is designed.
+#########################*********************#####################
+
+# This program is designed to managed and extend a list of products and user preferences to add any number of products in 
+# created list using the basic python data structures and control flow. 
+# The core operation that are used in this product_catalog.py codes are as given below.
+# Here I have create a list named Product_catalog and we can created for a collection of similar or different types of data items. Or Lists are used to store multiple items in a single variables. A list is created by placing items inside [ ] seperated by commas.
+
+# Dictionaries: Dictionaries are used to store data values in key:value pairs.
+# A dictionary is a collection which is ordered*, changeable and do not allow duplicates
+ 
+ # Loops: Python has two primitive loops commands: While loops and For loops.
+ # Here I have used While loops: With While loops we can execute a set of statement as long as condition is true.
+ # A While True loop is used to repeatedly prompt the user for input until they decide to stop. Python allows for user input this means we are able to ask the user for input as many as they decide. This allows flexibility, as the user can add as many preferences as they want without restarting program. Conditional logic (if statement) is used to check the user's choice and determine when to exit the loop. 
+ 
+ # Here For loop is used to iterate the list and display all stored products or user preferences products, ensuring that the output is easy to review.
+
+ # For this program I have created a List structure  because it allows multiple products to be stored in an ordered collection that can grow dynamically.
+# This types of program is needed for handling  1,00 or more data for data cleaning like removing duplicate data and other serveral changes would be necessary. 
